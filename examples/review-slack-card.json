@@ -1,0 +1,36 @@
+{
+  "text": "🔀 Needs a human: unrouted request: Short ambiguous message.",
+  "blocks": [
+    {
+      "type": "header",
+      "text": {
+        "type": "plain_text",
+        "text": "🔀 Needs a human: unrouted request",
+        "emoji": true
+      }
+    },
+    {
+      "type": "section",
+      "text": {
+        "type": "mrkdwn",
+        "text": "*Short ambiguous message.*"
+      }
+    },
+    {
+      "type": "context",
+      "elements": [
+        {
+          "type": "mrkdwn",
+          "text": "route `review` · fallback · 41% sure · source form · req_mx7o91yxw6vnq\nLow confidence (41%) for support. Could be support or sales"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "text": {
+        "type": "mrkdwn",
+        "text": "```{\n \"message\": \"hmm\"\n}```"
+      }
+    }
+  ]
+}

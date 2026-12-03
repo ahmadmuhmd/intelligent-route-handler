@@ -1,0 +1,39 @@
+{
+  "method": "POST",
+  "url": "https://dest.example/sales_lead",
+  "headers": {
+    "content-type": "application/json",
+    "x-routed-by": "intelligent-route-handler",
+    "x-route": "sales_lead",
+    "x-request-id": "req_mx7o84ygzh4jl",
+    "x-event-id": "hash:o5ozxr"
+  },
+  "body": {
+    "routing": {
+      "requestId": "req_mx7o84ygzh4jl",
+      "eventId": "hash:o5ozxr",
+      "route": "sales_lead",
+      "method": "ai",
+      "confidence": 0.94,
+      "source": "form",
+      "receivedAt": "2026-12-03T14:50:23.671Z",
+      "summary": "Northwind (200 employees) requests a demo and Enterprise pricing.",
+      "extracted": {
+        "name": "Laura Chen",
+        "email": "laura@northwind.com",
+        "company": "Northwind",
+        "phone": "",
+        "topic": "demo and Enterprise pricing",
+        "urgency": "normal"
+      },
+      "reason": "Prospect asking for a demo and Enterprise pricing"
+    },
+    "payload": {
+      "form": "website-contact",
+      "name": "Laura Chen",
+      "email": "laura@northwind.com",
+      "company": "Northwind",
+      "message": "We are a 200-person logistics company. Could we book a demo and get Enterprise pricing?"
+    }
+  }
+}

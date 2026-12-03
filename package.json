@@ -1,0 +1,13 @@
+{
+  "name": "intelligent-route-handler",
+  "version": "1.0.0",
+  "description": "n8n workflow: one webhook for every request. Rules first, AI when needed, reliable delivery with dead-letter alerts.",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "build": "node scripts/build-workflow.js",
+    "test": "npm run build && node --test tests/workflow.test.js"
+  },
+  "engines": { "node": ">=18" },
+  "keywords": ["n8n", "webhook", "router", "ai", "llm", "automation", "integration", "dead-letter-queue"]
+}
